@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.scantail.server</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/local/bin/scantail</string>
+        <string>serve</string>
+        <string>--port</string>
+        <string>8787</string>
+        <string>--data-dir</string>
+        <string>/var/lib/scantail</string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>MACVENDORS_API_KEY</key>
+        <string>YOUR_API_KEY_HERE</string>
+    </dict>
+    <key>StandardOutPath</key>
+    <string>/var/log/scantail-server.log</string>
+    <key>StandardErrorPath</key>
+    <string>/var/log/scantail-server.log</string>
+</dict>
+</plist>

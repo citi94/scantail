@@ -1,0 +1,29 @@
+# Claude Code context file (contains personal info)
+CLAUDE.md
+claude.md
+
+# Binaries (at root only)
+/scantail
+/scantail-*
+*.exe
+/dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Syncthing conflicts
+*.sync-conflict-*
+.stfolder/
+.stversions/
+
+# Test files
+/tmp/
+
+# Config with secrets
+config.yaml

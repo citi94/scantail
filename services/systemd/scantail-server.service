@@ -1,0 +1,15 @@
+[Unit]
+Description=Scantail Server
+After=network.target tailscaled.service
+Wants=tailscaled.service
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/scantail serve --port 8787 --data-dir /var/lib/scantail
+Restart=always
+RestartSec=10
+# Set your macvendors.com API key here for vendor lookups
+Environment=MACVENDORS_API_KEY=
+
+[Install]
+WantedBy=multi-user.target

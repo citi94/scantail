@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.scantail.scanner</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/local/bin/scantail</string>
+        <string>scan</string>
+        <string>--server</string>
+        <string>http://mac-mini.tailaaeb36.ts.net:8787</string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>StandardOutPath</key>
+    <string>/var/log/scantail-scanner.log</string>
+    <key>StandardErrorPath</key>
+    <string>/var/log/scantail-scanner.log</string>
+</dict>
+</plist>

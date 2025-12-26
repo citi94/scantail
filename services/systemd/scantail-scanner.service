@@ -1,0 +1,13 @@
+[Unit]
+Description=Scantail Network Scanner
+After=network.target tailscaled.service
+Wants=tailscaled.service
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/scantail scan --server http://mac-mini.tailaaeb36.ts.net:8787
+Restart=always
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target
